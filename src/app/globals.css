@@ -1,0 +1,71 @@
+/* Fonts are loaded via next/font/google in app/layout.tsx */
+@import "tailwindcss";
+
+@theme {
+  /* ── BRAND TOKENS ── */
+  --color-background: #ffffff;
+  --color-primary: #2874f0;      /* sky blue */
+  --color-primary-dark: #1e5fd6;
+  --color-primary-light: #eaf3ff; /* surface / pale blue */
+  --color-success: #1ba672;
+  --color-error: #e5313d;
+  --color-warning: #f5a623;
+
+  --color-text: #14181f;         /* primary text */
+  --color-text-secondary: #5a6473;
+  --color-border: #dce6f5;
+  --color-border-strong: #c4d4ee;
+
+  /* ── SHADOWS (blue-tinted, soft) ── */
+  --shadow-card: 0 1px 3px rgba(40, 116, 240, 0.08), 0 4px 12px rgba(40, 116, 240, 0.06);
+  --shadow-card-hover: 0 4px 12px rgba(40, 116, 240, 0.12), 0 12px 28px rgba(40, 116, 240, 0.10);
+  --shadow-pop: 0 8px 28px rgba(40, 116, 240, 0.16);
+
+  /* ── RADII ── */
+  --radius-card: 12px;
+  --radius-pill: 999px;
+
+  /* ── TYPOGRAPHY ── */
+  --font-heading: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.5;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text);
+    letter-spacing: -0.01em;
+  }
+  * {
+    border-color: var(--color-border);
+  }
+}
+
+/* Utility for the dashed clarifying-question / note box */
+@layer utilities {
+  .note-box {
+    border: 2px dashed var(--color-primary);
+    background: var(--color-primary-light);
+    border-radius: var(--radius-card);
+  }
+  .toke-card {
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .chip-reason {
+    border-radius: var(--radius-pill);
+    background: var(--color-primary-light);
+    color: var(--color-primary-dark);
+  }
+}
