@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Standard Unite avatar">
+  <defs>
+    <linearGradient id="um-icon-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2874F0"/>
+      <stop offset="100%" stop-color="#1E5FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#um-icon-grad)"/>
+  <path d="M176 144 v128 a80 80 0 0 0 160 0 v-128" fill="none" stroke="#FFFFFF" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="368" r="24" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="Unite Mart">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#2874F0"/>
+  <path d="M22 18 v16 a10 10 0 0 0 20 0 v-16" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="46" r="3" fill="#FFFFFF"/>
+  <text x="74" y="38" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="800" fill="#2874F0" letter-spacing="-0.5">Unite</text>
+  <text x="74" y="55" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#2874F0" letter-spacing="4">MART</text>
+</svg>
